@@ -1,0 +1,31 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Environment
+.env
+.env.local
+
+# Data (don't commit meetings or uploaded audio)
+backend/uploads/
+backend/data/
+
+# ChromaDB cache
+.chroma/
+
+# HuggingFace model cache
+~/.cache/huggingface/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
